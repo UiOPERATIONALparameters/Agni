@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="agni_space_xs">4dp</dimen>
+    <dimen name="agni_space_sm">8dp</dimen>
+    <dimen name="agni_space_md">16dp</dimen>
+    <dimen name="agni_space_lg">24dp</dimen>
+    <dimen name="agni_space_xl">32dp</dimen>
+
+    <dimen name="agni_radius_sm">8dp</dimen>
+    <dimen name="agni_radius_md">12dp</dimen>
+    <dimen name="agni_radius_lg">16dp</dimen>
+
+    <dimen name="agni_text_caption">12sp</dimen>
+    <dimen name="agni_text_body">14sp</dimen>
+    <dimen name="agni_text_title">18sp</dimen>
+    <dimen name="agni_text_headline">24sp</dimen>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette — Japanese-inspired, minimalist, warm-neutral -->
+    <color name="agni_flame">#D94F2A</color>          <!-- main flame orange-red -->
+    <color name="agni_ember">#A3261B</color>          <!-- deep ember red -->
+    <color name="agni_gold">#C9A961</color>           <!-- warm gold accent -->
+    <color name="agni_ink">#1A1614</color>            <!-- warm ink near-black -->
+    <color name="agni_paper">#FAF7F2</color>          <!-- warm paper off-white -->
+    <color name="agni_paper_dim">#EFE9DF</color>      <!-- dimmer paper for cards -->
+    <color name="agni_stone">#7A716A</color>          <!-- stone gray for secondary text -->
+    <color name="agni_mist">#B8B0A8</color>           <!-- mist for dividers -->
+
+    <!-- Dark theme variants (declared in base so lint is happy; overridden in values-night) -->
+    <color name="agni_ink_dark">#0E0B09</color>
+    <color name="agni_paper_dark">#14100E</color>
+    <color name="agni_paper_dim_dark">#1F1814</color>
+    <color name="agni_stone_dark">#9C938A</color>
+    <color name="agni_mist_dark">#2A2320</color>
+</resources>

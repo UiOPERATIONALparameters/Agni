@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="agni_ink_dark">#0E0B09</color>
+    <color name="agni_paper_dark">#14100E</color>
+    <color name="agni_paper_dim_dark">#1F1814</color>
+    <color name="agni_stone_dark">#9C938A</color>
+    <color name="agni_mist_dark">#2A2320</color>
+
+    <style name="Theme.Agni" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/agni_paper_dark</item>
+        <item name="android:statusBarColor">@color/agni_paper_dark</item>
+        <item name="android:navigationBarColor">@color/agni_paper_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+    </style>
+
+    <style name="Theme.Agni.Splash" parent="Theme.Agni">
+        <item name="android:windowBackground">@color/agni_paper_dark</item>
+    </style>
+</resources>

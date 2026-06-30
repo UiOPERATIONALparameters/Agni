@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agni</string>
+    <string name="accessibility_service_label">Agni Agent</string>
+    <string name="accessibility_service_description">Agni is an AI agent that controls your phone to perform multi-step tasks on your behalf. It reads the on-screen UI, taps buttons, types text, and navigates apps to complete tasks you describe in natural language. Enable this service to allow Agni to see and interact with your screen.</string>
+
+    <!-- Notification channels -->
+    <string name="notif_channel_agent">Agni Agent</string>
+    <string name="notif_channel_agent_desc">Shows when Agni is actively running a task</string>
+    <string name="notif_channel_errors">Agni Errors</string>
+    <string name="notif_channel_errors_desc">Critical errors and permission issues</string>
+
+    <!-- Notification text -->
+    <string name="notif_agent_running">Agni is working</string>
+    <string name="notif_agent_idle">Agni is ready</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_action_open">Open</string>
+</resources>
